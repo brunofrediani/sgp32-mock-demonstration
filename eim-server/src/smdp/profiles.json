@@ -1,0 +1,24 @@
+[
+    {
+        "activationCode":
+        "LPA:1$consumer.smdp.example.com$A1B2C3D4",
+        "profile": {
+            "iccid": "8955000000000000001",
+            "name": "TIM Brasil",
+            "operator": "TIM",
+            "mcc": "724",
+            "mnc": "04"
+        }
+    },
+    {
+        "activationCode":
+        "LPA:1$consumer.smdp.example.com$X9Y8T7W6",
+        "profile": {
+            "iccid": "8955000000000000002",
+            "name": "VIVO Brasil",
+            "operator": "VIVO",
+            "mcc": "724",
+            "mnc": "06"
+        }
+    }
+]
